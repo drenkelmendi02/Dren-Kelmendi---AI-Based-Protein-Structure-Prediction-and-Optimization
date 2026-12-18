@@ -4,14 +4,14 @@ from protein.representation.structure import ProteinStructure
 from protein.representation.constraints import is_valid_structure
 
 
-# Drejtimet e mundshme në hapësirën 3D
+
 DIRECTIONS = [
-    (1, 0, 0),   # Right
-    (-1, 0, 0),  # Left
-    (0, 1, 0),   # Up
-    (0, -1, 0),  # Down
-    (0, 0, 1),   # Forward
-    (0, 0, -1)   # Backward
+    (1, 0, 0),   
+    (-1, 0, 0),  
+    (0, 1, 0),   
+    (0, -1, 0), 
+    (0, 0, 1),   
+    (0, 0, -1)  
 ]
 
 
