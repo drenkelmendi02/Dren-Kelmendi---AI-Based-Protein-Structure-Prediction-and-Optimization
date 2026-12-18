@@ -10,7 +10,7 @@ from evaluation.metrics import measure_performance
 from evaluation.energy import calculate_energy
 
 
-# Original protein sequence
+
 sequence = "ACDEFGHIKL"
 
 # Convert sequence to HP representation

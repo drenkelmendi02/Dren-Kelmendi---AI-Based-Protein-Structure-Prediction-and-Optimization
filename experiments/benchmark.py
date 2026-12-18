@@ -13,9 +13,6 @@ from algorithms.genetic_algorithm import genetic_algorithm
 from evaluation.metrics import measure_performance
 
 
-# ==========================================
-# BENCHMARK CONFIGURATION
-# ==========================================
 
 PROTEIN_LENGTHS = (10, 15, 20, 25, 30)
 
@@ -33,9 +30,6 @@ GA_MUTATION_RATE = 0.3
 GA_CROSSOVER_RATE = 0.8
 
 
-# ==========================================
-# PROTEIN SEQUENCE GENERATION
-# ==========================================
 
 SEQUENCE_PATTERNS = {
     "balanced": "HHPPHPPH",
@@ -72,9 +66,6 @@ def get_sequence_cases(length):
     return cases
 
 
-# ==========================================
-# COMMON STATISTICS
-# ==========================================
 
 def extract_statistics(statistics):
     """
@@ -105,9 +96,6 @@ def extract_statistics(statistics):
     }
 
 
-# ==========================================
-# BENCHMARK SIMULATED ANNEALING
-# ==========================================
 
 def benchmark_sa(hp_sequence, seed):
 
@@ -186,9 +174,6 @@ def benchmark_ga(hp_sequence, seed):
     return output
 
 
-# ==========================================
-# AGGREGATE RESULTS
-# ==========================================
 
 def summarize_results(
     algorithm,
@@ -270,9 +255,6 @@ def summarize_results(
     return summary
 
 
-# ==========================================
-# RUN COMPLETE BENCHMARK
-# ==========================================
 
 def run_benchmark(
     lengths=PROTEIN_LENGTHS,
@@ -392,9 +374,6 @@ def run_benchmark(
     return all_results
 
 
-# ==========================================
-# SAVE RESULTS TO CSV
-# ==========================================
 
 def save_results_to_csv(results):
 
@@ -428,9 +407,7 @@ def save_results_to_csv(results):
     print(output_path)
 
 
-# ==========================================
-# MAIN
-# ==========================================
+
 
 if __name__ == "__main__":
 
